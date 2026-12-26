@@ -1,2 +1,5 @@
-# cps-test-tool
-Free CPS Test - measure clicks per second in 1, 5, 10, 30 and 60 second tests with history and graph.
+# spin-the-wheel-tool
+
+Free Spin The Wheel - add custom entries, spin for a random winner with confetti, and save your lists on your device.
+
+Live: https://spin-the-wheel-tool.vercel.app/
