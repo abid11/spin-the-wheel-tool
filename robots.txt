@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cps-test-tool.vercel.app/sitemap.xml
+Sitemap: https://spin-the-wheel-tool.vercel.app/sitemap.xml
